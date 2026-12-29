@@ -1,0 +1,253 @@
+:root {
+  --bg-top: #141923;
+  --bg-bottom: #231926;
+  --card: rgba(255, 255, 255, 0.06);
+  --border: rgba(255, 255, 255, 0.14);
+  --text: #fff8fa;
+  --muted: #c9bfd1;
+  --rose: #ff6b9d;
+  --mint: #7ee8b7;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at top, #2a2240 0%, var(--bg-top) 45%, var(--bg-bottom) 100%);
+  display: flex;
+  justify-content: center;
+  padding: 24px 16px 48px;
+}
+
+.garden-wrap {
+  width: 100%;
+  max-width: 520px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.garden-header {
+  text-align: center;
+}
+
+.eyebrow {
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--rose);
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+h1 {
+  font-size: clamp(1.8rem, 6vw, 2.5rem);
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.progress-pill {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  font-size: 0.82rem;
+  color: var(--mint);
+  font-weight: 600;
+}
+
+.garden-stage {
+  position: relative;
+  height: 250px;
+  border-radius: 18px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.04) 0%, rgba(255, 107, 157, 0.08) 100%);
+  border: 1px solid var(--border);
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  padding: 0 18px 46px;
+}
+
+.soil-layer {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 68px;
+  pointer-events: none;
+}
+
+.plant-btn {
+  position: relative;
+  z-index: 2;
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  height: 185px;
+  width: 64px;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.blossom {
+  font-size: 2.1rem;
+  line-height: 1;
+  transform: translateY(14px) scale(0.72);
+  filter: grayscale(0.65) brightness(0.8);
+  transition: transform 0.35s cubic-bezier(0.22, 1.35, 0.36, 1), filter 0.3s ease;
+}
+
+.plant-btn.bloomed .blossom {
+  transform: translateY(0) scale(1.18);
+  filter: none;
+}
+
+.stem {
+  width: 5px;
+  height: 78px;
+  margin-top: 4px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #58c98a, #266b47);
+  transform-origin: bottom center;
+  transform: scaleY(0.65);
+  transition: transform 0.35s ease;
+}
+
+.plant-btn.bloomed .stem {
+  transform: scaleY(1);
+}
+
+.plant-btn.active .blossom {
+  drop-shadow: 0 0 14px rgba(255, 107, 157, 0.7);
+  text-shadow: 0 0 16px rgba(255, 107, 157, 0.85);
+}
+
+.note-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  min-height: 145px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.note-flower {
+  font-size: 2rem;
+}
+
+.note-card h2 {
+  font-size: 1.15rem;
+}
+
+.note-card p {
+  color: var(--muted);
+  font-size: 0.96rem;
+  line-height: 1.55;
+  max-width: 42ch;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  flex: 1;
+  border: none;
+  border-radius: 12px;
+  padding: 13px 16px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  background: var(--card);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #ff5d8f, #ff8fab);
+  color: #190910;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 50;
+}
+
+.modal-backdrop.open {
+  display: flex;
+}
+
+.modal-card {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  background: #1d1626;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 26px 22px;
+}
+
+.modal-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.letter-text {
+  margin-top: 10px;
+  line-height: 1.65;
+  color: #f6e9f0;
+  white-space: pre-line;
+}
+
+.signature {
+  margin-top: 16px;
+  color: var(--rose);
+  font-style: italic;
+}
