@@ -3,20 +3,20 @@
 // ==========================================
 const gardenConfig = {
   title: "A Bouquet for You",
-  subtitle: "Tap each bud to bloom a flower and read one reason you're my favorite.",
-  finalHeading: "Happy Us Day",
+  subtitle: "the things i liked about you 🥴",
+  finalHeading: "bhondu 😋",
   finalLetter:
-    "Write your short closing note here—something honest, simple, and easy to read on her phone.\n\nWhenever you want a reminder, just open this link again.",
+    "if i am being honest these are the things how i express my feelings towards you so this is a big deal for me 🙇 you mean a lot to me tbh. so if u ever feel like he doesn't wanna talk to me and he is bored by me that thing will never happen i swear on my life. so before keeping yourself silent please talk to me if anything bothers you 🐨.\n\nWhenever you want a reminder, just open this link again.",
   signature: "— Yours, Always"
 };
 
 const flowers = [
-  { id: "f1", bud: "🌷", title: "Your Laugh", stemHeight: 82, note: "The way you laugh turns even a boring day into a good one." },
-  { id: "f2", bud: "🌹", title: "Your Patience", stemHeight: 104, note: "Thanks for putting up with my moods and still checking in." },
-  { id: "f3", bud: "🌻", title: "Your Energy", stemHeight: 90, note: "You bring warmth into every conversation without even trying." },
-  { id: "f4", bud: "🌸", title: "Inside Jokes", stemHeight: 112, note: "Half the things we say wouldn't make sense to anyone else." },
-  { id: "f5", bud: "🪻", title: "Late Talks", stemHeight: 86, note: "My favorite chats are the ones that go way past when we planned to sleep." },
-  { id: "f6", bud: "💐", title: "Just Being You", stemHeight: 98, note: "No big speech needed—I'm just really glad it's you." }
+  { id: "f1", bud: "🌷", title: "appki akheeeee........ 🙇", stemHeight: 82, note: "The way you laugh turns even a boring day into a good one." },
+  { id: "f2", bud: "🌹", title: "aap bina kuch puche hamari baat sunlena 🙇 ", stemHeight: 104, note: "Thanks for putting up with my moods and still checking in." },
+  { id: "f3", bud: "🌻", title: "aapka attitude 😋😋", stemHeight: 90, note: "You bring warmth into every conversation without even trying." },
+  { id: "f4", bud: "🌸", title: "aapki smile 😋", stemHeight: 112, note: "Half the things we say wouldn't make sense to anyone else." },
+  { id: "f5", bud: "🪻", title: "aapki awaj(2-3 baar hi suni hew phir bhi 😋😋)", stemHeight: 86, note: "My favorite chats are the ones that go way past when we planned to sleep." },
+  { id: "f6", bud: "💐", title: "and the last mujhe me itni kami he phir bhi mere sath rehte ho aap 😋", stemHeight: 98, note: "No big speech needed—I'm just really glad it's you." }
 ];
 
 // ==========================================
