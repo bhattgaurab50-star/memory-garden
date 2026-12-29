@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Memory Garden</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="garden-wrap">
+    <header class="garden-header">
+      <p class="eyebrow">TAP TO BLOOM</p>
+      <h1 id="garden-title">A Bouquet for You</h1>
+      <p class="subtitle" id="garden-subtitle">
+        Tap each bud to bloom a flower and read one reason you're my favorite.
+      </p>
+      <div class="progress-pill" id="progress-pill">0 / 6 bloomed</div>
+    </header>
+
+    <section class="garden-stage" id="garden-stage" aria-label="Interactive flower garden">
+      <svg class="soil-layer" viewBox="0 0 400 90" preserveAspectRatio="none">
+        <path d="M0,38 Q100,15 200,36 T400,30 L400,90 L0,90 Z" fill="#2c1d18" />
+        <path d="M0,46 Q120,34 240,48 T400,42 L400,90 L0,90 Z" fill="#1e1411" />
+      </svg>
+    </section>
+
+    <section class="note-card" id="note-card">
+      <div class="note-flower" id="note-flower">🌱</div>
+      <h2 id="note-heading">Pick a flower to start</h2>
+      <p id="note-body">
+        Each stem holds a little memory or compliment. Once all of them bloom, your final note unlocks here.
+      </p>
+    </section>
+
+    <div class="actions">
+      <button class="btn btn-secondary" id="bloom-all-btn">Bloom All</button>
+      <button class="btn btn-primary" id="letter-btn" disabled>Unlock Final Letter 🔒</button>
+    </div>
+  </main>
+
+  <div class="modal-backdrop" id="letter-backdrop" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <button class="modal-close" id="letter-close" aria-label="Close">✕</button>
+      <p class="eyebrow">FINAL NOTE</p>
+      <h3 id="letter-heading">For You</h3>
+      <p class="letter-text" id="letter-text"></p>
+      <p class="signature" id="letter-signature"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
